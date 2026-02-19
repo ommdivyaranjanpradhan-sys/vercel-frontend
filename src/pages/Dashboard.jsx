@@ -6,7 +6,7 @@ export default function Dashboard() {
   const [books, setBooks] = useState([]);
 
   useEffect(() => {
-    axios.get("http://localhost:5000/api/books/all")
+    axios.get("https://backend-tt1d.onrender.com/api/books/all")
       .then(res => setBooks(res.data));
   }, []);
 

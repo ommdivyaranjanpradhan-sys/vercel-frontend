@@ -10,7 +10,7 @@ export default function AdminDashboard() {
   });
 
   useEffect(() => {
-    axios.get("http://localhost:5000/api/stats")
+    axios.get("https://backend-tt1d.onrender.com/api/stats")
       .then(res => setStats(res.data));
   }, []);
 

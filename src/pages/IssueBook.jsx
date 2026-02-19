@@ -16,10 +16,10 @@ export default function IssueBook() {
     const fetchData = async () => {
       try {
         const [booksRes, studentsRes] = await Promise.all([
-          axios.get("http://localhost:5000/api/books/all", {
+          axios.get("https://backend-tt1d.onrender.com/api/books/all", {
             headers: { Authorization: token },
           }),
-          axios.get("http://localhost:5000/api/students/all", {
+          axios.get("https://backend-tt1d.onrender.com/api/students/all", {
             headers: { Authorization: token },
           }),
         ]);
@@ -45,7 +45,7 @@ export default function IssueBook() {
       setLoading(true);
 
       await axios.post(
-        "http://localhost:5000/api/issues/book",
+        "https://backend-tt1d.onrender.com/api/issues/book",
         { book, student },
         {
           headers: { Authorization: token },

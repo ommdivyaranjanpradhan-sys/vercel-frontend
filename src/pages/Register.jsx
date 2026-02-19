@@ -32,7 +32,7 @@ export default function Register() {
       setLoading(true);
 
       const res = await axios.post(
-        "http://localhost:5000/api/users/register",
+        "https://backend-tt1d.onrender.com/api/users/register",
         {
           ...form,
           role: "admin", // Force admin creation

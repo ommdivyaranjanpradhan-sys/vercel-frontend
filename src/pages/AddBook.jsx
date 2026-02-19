@@ -15,7 +15,7 @@ export default function AddBook() {
   };
 
   const addBook = async () => {
-    await axios.post("http://localhost:5000/api/books/add", form);
+    await axios.post("https://backend-tt1d.onrender.com/api/books/add", form);
     alert("Book Added Successfully");
     setForm({ title: "", author: "", category: "", quantity: 1 });
   };

@@ -12,7 +12,7 @@ export default function AddStudent() {
   const addStudent = async () => {
     if (!form.name || !form.mobile) return alert("Fill all fields");
 
-    await axios.post("http://localhost:5000/api/students/add", form);
+    await axios.post("https://backend-tt1d.onrender.com/api/students/add", form);
     alert("Student Added Successfully");
     setForm({ name: "", mobile: "" });
   };

@@ -10,7 +10,7 @@ export default function ReturnBook() {
 
   const loadData = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/issues/all", {
+      const res = await axios.get("https://backend-tt1d.onrender.com/api/issues/all", {
         headers: { Authorization: token },
       });
       setIssues(res.data);
@@ -30,7 +30,7 @@ export default function ReturnBook() {
       setLoading(true);
 
       await axios.delete(
-        "http://localhost:5000/api/issues/return/" + id,
+        "https://backend-tt1d.onrender.com/api/issues/return/" + id,
         {
           headers: { Authorization: token },
         }
